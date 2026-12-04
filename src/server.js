@@ -18,7 +18,7 @@ const CORS_ORIGIN = (process.env.CORS_ORIGIN || "http://localhost:3000")
 
 const app = express();
 app.use(cors({ origin: CORS_ORIGIN }));
-app.use(express.json());
+app.use(express.json({limit: "2mb"}));
 app.use(router);
 
 try {

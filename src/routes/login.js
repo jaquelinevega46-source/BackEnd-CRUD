@@ -1,6 +1,7 @@
 import express from 'express';
 import { login } from '../controllers/login.js';
 import { verificarToken } from '../middlewares/auth.js';
+import rateLimit from 'express-rate-limit';
 
 const router = express.Router();
 
