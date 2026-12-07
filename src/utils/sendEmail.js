@@ -23,11 +23,14 @@ const transporter = nodemailer.createTransport({
   },
 });
 
+<<<<<<< HEAD
+=======
 export async function sendMail(to, subject, htmlContent) {
   if (process.env.NODE_ENV === "test"){
     return{ messageId: "test-mocñ-id"};
   }
   
+>>>>>>> 07e36748761a02a4af983c104192982180832a6a
 export async function sendMail(to, subject, htmlContent, textContent = '') {
   try {
     const fromAddress = process.env.MAIL_FROM || process.env.SMTP_USER;
